@@ -33,7 +33,7 @@ dnspython==2.8.0
 gunicorn==22.0.0
 
 # Security
-cryptography==46.0.7
+cryptography==48.0.1
 
 # MFA / TOTP
 pyotp==2.9.0
